@@ -26,7 +26,7 @@ To our knowledge, this is the first framework to use formal target trial emulati
 
 ## Document
 
-The full preprint is available as [preprint.pdf](./preprint.pdf).
+The full preprint is available as [ascend_flat_working.pdf](./ascend_flat_working.pdf).
 
 ---
 
